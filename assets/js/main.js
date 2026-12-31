@@ -97,3 +97,24 @@ if (contactForm && contactStatus) {
         }
     });
 }
+/*===== THEME TOGGLE =====*/
+const themeToggle = document.getElementById('theme-toggle');
+const themeIcon = themeToggle.querySelector('i');
+
+function showTheme(isDark) {
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+    themeIcon.className = isDark ? 'bx bx-sun' : 'bx bx-moon';
+}
+
+showTheme(document.documentElement.dataset.theme === 'dark');
+
+themeToggle.addEventListener('click', () => {
+    const isDark = document.documentElement.dataset.theme !== 'dark';
+    if (isDark) {
+        document.documentElement.dataset.theme = 'dark';
+    } else {
+        delete document.documentElement.dataset.theme;
+    }
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    showTheme(isDark);
+});

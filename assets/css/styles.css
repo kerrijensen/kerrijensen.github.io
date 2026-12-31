@@ -6,6 +6,12 @@
   --font-semi: 600;
   --first-color: #A47DAB;
   --second-color: #302438;
+  --bg-color: #FAF7FB;
+  --accent-text: #76537d;
+  --muted-text: #67576c;
+  --on-accent: #211725;
+  --footer-bg: #302438;
+  --footer-text: #FAF7FB;
   /*===== Fuente y tipografia =====*/
   --body-font: "Poppins", sans-serif;
   --big-font-size: 2rem;
@@ -26,6 +32,15 @@
     --normal-font-size: 1rem;
     --smaller-font-size: .875rem;
   }
+}
+/*===== DARK MODE =====*/
+:root[data-theme="dark"] {
+  --bg-color: #1C1520;
+  --second-color: #EDE6F0;
+  --accent-text: #C7A3CE;
+  --muted-text: #B3A6B8;
+  --footer-bg: #2A2031;
+  --footer-text: #EDE6F0;
 }
 
 /*===== BASE =====*/
@@ -272,7 +287,7 @@ img {
 
 /* ===== FOOTER =====*/
 .footer {
-  background-color: var(--second-color);
+  background-color: var(--footer-bg);
   color: #fff;
   text-align: center;
   font-weight: var(--font-semi);
@@ -444,25 +459,25 @@ img {
 }
 /* Lilac theme */
 body {
-  background-color: #FAF7FB;
+  background-color: var(--bg-color);
   color: var(--second-color);
 }
 
 .l-header,
 .nav__menu {
-  background-color: #FAF7FB;
+  background-color: var(--bg-color);
 }
 
 /* Dark plum keeps headings readable */
 .section-title,
 .home__title-color {
-  color: #76537D;
+  color: var(--accent-text);
 }
 
 /* Lilac buttons with dark text */
 .button {
   background-color: var(--first-color);
-  color: #211725;
+  color: var(--on-accent);
 }
 
 .button:hover {
@@ -471,8 +486,8 @@ body {
 
 /* Deep plum footer */
 .footer {
-  background-color: var(--second-color);
-  color: #FAF7FB;
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
 }
 /* Initials logo beside name */
 .nav__logo {
@@ -489,7 +504,7 @@ body {
   height: 42px;
   flex-shrink: 0;
   background-color: #A47DAB;
-  color: #211725;
+  color: var(--on-accent);
   border-radius: 50%;
   font-size: 1.1rem;
   font-weight: 600;
@@ -515,7 +530,7 @@ body {
 
 .project__dates {
   margin-bottom: 0.5rem;
-  color: #67576c;
+  color: var(--muted-text);
 }
 
 .project__tech {
@@ -546,13 +561,13 @@ body {
 .project__figure figcaption {
   margin-top: 0.75rem;
   font-size: 0.8rem;
-  color: #67576c;
+  color: var(--muted-text);
 }
 
 .project__link {
   display: inline-block;
   margin-top: 0.5rem;
-  color: #76537d;
+  color: var(--accent-text);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -598,7 +613,7 @@ body {
 }
 
 .achievement a {
-  color: #76537d;
+  color: var(--accent-text);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -654,7 +669,7 @@ body {
   min-width: 44px;
   min-height: 44px;
   margin: 0;
-  color: #FAF7FB;
+  color: var(--footer-text);
   font-size: 1.5rem;
 }
 
@@ -771,7 +786,7 @@ body {
 }
 
 .skills-overview__list li::marker {
-  color: #76537d;
+  color: var(--accent-text);
 }
 
 .skills-overview__list--plain {
@@ -780,10 +795,75 @@ body {
 }
 
 .skills-overview__list strong {
-  color: #76537d;
+  color: var(--accent-text);
   font-weight: 600;
 }
 .skills__group,
 .achievement__header h4 {
   line-height: 1.6;
+}
+/* ===== THEME FIXES ===== */
+.nav__link {
+  color: var(--second-color);
+}
+
+.contact__input {
+  background-color: transparent;
+  color: var(--second-color);
+}
+/* ===== THEME TOGGLE ===== */
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--second-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  color: var(--accent-text);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+@media screen and (min-width: 768px) {
+  .nav__menu {
+    margin-left: auto;
+  }
+
+  .nav__actions {
+    margin-left: 1.5rem;
+  }
+}
+
+body,
+.l-header,
+.nav__menu,
+.footer {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .l-header,
+  .nav__menu,
+  .footer {
+    transition: none;
+  }
 }
