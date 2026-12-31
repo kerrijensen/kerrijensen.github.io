@@ -188,19 +188,19 @@
 
                     <article class="experience__item">
                         <div class="experience__header">
-                            <h3 class="skills__subtitle">Student Software Developer</h3>
+                            <h3 class="skills__subtitle">Student Software Developer - Administrative Systems</h3>
 
                             <div class="experience__meta">
                                 <p>Southern Utah University</p>
-                                <p>April 2026 – Present</p>
+                                <p>April 2026 – January 2027</p>
                             </div>
                         </div>
 
                         <ul class="experience__bullets">
-                            <li>Collaborate with university developers on Talon, an in-house ticketing system designed to replace costly third-party software as part of the university’s new portal migration.</li>
-                            <li>Develop application features using Python, React, Django, PostgreSQL, and REST APIs, including database migrations and role-based permissions.</li>
-                            <li>Help transition existing university systems to the new portal, focusing on accessibility, efficiency, and ease of use.</li>
-                            <li>Participate in team testing and code reviews to improve application functionality and reliability.</li>
+                            <li>Developed 25 full-stack features for Talon, SUU's in-house ticketing platform, replacing Jira for 8 departments and 6,400+ IT tickets a year, including live analytics dashboards.</li>
+                            <li>Partnered with IT Help Desk stakeholders to migrate their legacy workflow and 12 queues into Talon, running staff onboarding and turning feedback into prioritized releases.</li>
+                            <li>Designed the backend for SUU's Help Center knowledge base, covering permissions, article editing and AI-powered search, and delivered it in 14 merged PRs.</li>
+                            <li>Directed AI coding agents through design workflows, verifying every change with 800+ automated tests and peer code review before release.</li>
                         </ul>
                     </article>
 
@@ -215,15 +215,14 @@
                         </div>
 
                         <ul class="experience__bullets">
-                            <li>Resolved 30+ weekly support requests from students and faculty involving hardware, software, account access, authentication, networking, and device issues.</li>
-                            <li>Diagnosed unfamiliar technical problems and managed user accounts.</li>
-                            <li>Explained solutions clearly to non-technical users.</li>
+                            <li>Resolved 30+ weekly support requests from students and faculty involving hardware, software, account access, authentication, networking, and device issues, turning them into clear fixes and escalations.</li>
+                            <li>Diagnosed technical problems, managed user accounts, and explained solutions clearly to non-technical users.</li>
                         </ul>
                     </article>
 
                     <article class="experience__item">
                         <div class="experience__header">
-                            <h3 class="skills__subtitle">AmeriCorps STEM Teaching Assistant</h3>
+                            <h3 class="skills__subtitle">AmeriCorps STEM Teaching Assistant - SUU PREP</h3>
 
                             <div class="experience__meta">
                                 <p>SUU PREP</p>
@@ -238,14 +237,161 @@
                         </ul>
                     </article>
 
+
+                    <article class="experience__item">
+                        <div class="experience__header">
+                            <div class="experience__titles">
+                                <h3 class="skills__subtitle">Fellow - Michael O. Leavitt Center for Politics and Public Service</h3>
+                                <p class="experience__role">Former Executive Council Member</p>
+                            </div>
+                            <div class="experience__meta">
+                                <p>Southern Utah University</p>
+                                <p>February 2023 – December 2026</p>
+                            </div>
+                        </div>
+
+                        <ul class="experience__bullets">
+                            <li>Organized 7 service events connecting students with volunteer opportunities on campus and in the Cedar City community.</li>
+                            <li>Created and published a weekly News Minute for the Marketing Committee, summarizing recent local, national, and international news in a clear, nonpartisan format for 1,400+ Instagram followers.</li>
+                            <li>Researched and presented current policy issues at 12 Pizza and Politics discussions for 300+ students.</li>
+                        </ul>
+                    </article>
+
                 </div>
             </section>
 
+            
             <!--===== PROJECTS =====-->
             <section class="work section" id="work">
                 <h2 class="section-title">Projects</h2>
 
                 <div class="projects__list bd-grid">
+
+                    <article class="project-card project-card--with-image" id="talon-dashboards">
+                        <figure class="project__figure">
+                             <a href="assets/img/talon-dashboard.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Open the Talon dashboard screenshot full size in a new tab">
+                                <img
+                                    src="assets/img/talon-dashboard.png"
+                                    alt="Talon dashboard with an open-ticket count, a monthly leaderboard chart, a list of assigned tickets, and a live activity stream"
+                                    class="project__image"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>
+                                Talon dashboard · shown with sample data · click to enlarge
+                            </figcaption>
+                        </figure>
+
+                        <div>
+                            <div class="project__header">
+                                <h3 class="skills__subtitle">Talon Dashboards</h3>
+                                <p class="project__dates">Southern Utah University · Fall 2026</p>
+                            </div>
+                            <p class="project__tech">Python, FastAPI, React, PostgreSQL</p>
+
+                            <p class="project__problem">
+                                <strong>Problem:</strong> The IT Help Desk relied on Jira
+                                dashboards that Talon didn't have, so leaving Jira meant
+                                losing them.
+                            </p class="project__problem">
+
+                            <ul>
+                                <li>Built monthly leaderboards and a live activity stream,
+                                    so leads can see each person's resolved tickets without
+                                    exporting data.</li>
+                                <li>Set up 3 production dashboards for IT, a department
+                                    handling 6,400+ tickets a year.</li>
+                                <li>Made chart slices clickable: clicking "Unassigned" on a
+                                    pie chart opens exactly those tickets.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card--with-image" id="talon-notifications">
+                        <figure class="project__figure">
+                            <a href="assets/img/talon-notifications.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Open the Talon Inbox screenshot full size in a new tab">
+                                <img
+                                    src="assets/img/talon-notifications.png"
+                                    alt="Talon Inbox page grouped by ticket, with the notification bell open on top showing recent notes from agents"
+                                    class="project__image"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>
+                                Talon Inbox and notification bell · shown with sample data · click to enlarge
+                            </figcaption>
+                        </figure>
+
+                        <div>
+                            <div class="project__header">
+                                <h3 class="skills__subtitle">Talon Notifications</h3>
+                                <p class="project__dates">Southern Utah University · Winter 2026</p>
+                            </div>
+                            <p class="project__tech">Python, FastAPI, React, PostgreSQL</p>
+
+                            <p class="project__problem">
+                                <strong>Problem:</strong> Agents heard about ticket updates
+                                through email or by checking tickets by hand, and the new
+                                in-app bell picked who to notify differently than email did,
+                                so the two could disagree.
+                            </p>
+
+                            <ul>
+                                <li>Built a "Inbox" feed and notification bell, so agents
+                                    see their ticket updates inside Talon.</li>
+                                <li>Rebuilt notifications as one shared list that feeds both
+                                    email and the bell, so they always match.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+
+                    <article class="project-card project-card--with-image" id="help-center">
+                        <figure class="project__figure">
+                            <a href="assets/img/help-center-votes.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Open the Help Center screenshot full size in a new tab">
+                                <img
+                                    src="assets/img/help-center-votes.png"
+                                    alt="Help Center article with the Was this helpful vote widget open, asking what was missing"
+                                    class="project__image"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>
+                                Help Center article and helpful votes · shown with sample data · click to enlarge
+                            </figcaption>
+                        </figure>
+
+                        <div>
+                            <div class="project__header">
+                                <h3 class="skills__subtitle">Help Center Knowledge Base</h3>
+                                <p class="project__dates">Southern Utah University · Summer 2026</p>
+                            </div>
+                            <p class="project__tech">Python, FastAPI, React, PostgreSQL, pgvector</p>
+
+                            <p class="project__problem">
+                                <strong>Problem:</strong> SUU needed one place where staff could
+                                publish help articles and students could find answers, even
+                                without knowing the right keyword.
+                            </p>
+
+                            <ul>
+                                <li>Designed the backend across 14 merged PRs, covering who can
+                                    edit or view each topic, article editing, and AI search that
+                                    matches by meaning as well as keywords.</li>
+                                <li>Built "Was this helpful?" votes front to back. After code
+                                    review found ways to spoof the vote limits, I redesigned it so
+                                    every vote is tied only to an anonymous signed cookie, with no
+                                    account and no IP stored, so readers stay honest.</li>
+                            </ul>
+                        </div>
+                    </article>
+
 
                     <article class="project-card project-card--with-image" id="coffee-corner">
                         <figure class="project__figure">
