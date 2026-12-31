@@ -14,7 +14,7 @@ My personal portfolio website, featuring my software development work, professio
 
 The code for these projects belongs to SUU and is not public; the portfolio shows screenshots and what I built.
 
-### School and Personal Projects
+### Other Projects
 
 - **Coffee Corner:** A full-stack Django application for discovering coffee shops, writing reviews, saving favorites, and keeping a coffee journal.
 - **Smart Parking Spot Detection:** A computer-vision research project using OpenCV and YOLO, presented at UCUR 2026.
