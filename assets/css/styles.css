@@ -754,3 +754,36 @@ body {
   margin: 0.25rem 0 1.6em;
   color: var(--second-color);
 }
+/* ===== KEY SKILLS GROUPS ===== */
+.skills__group {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.skills-overview__list + .skills__group {
+  margin-top: 1.5rem;
+}
+
+.skills-overview__list li {
+  margin-bottom: 0.65rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.skills-overview__list li::marker {
+  color: #76537d;
+}
+
+.skills-overview__list--plain {
+  padding-left: 0;
+  list-style: none;
+}
+
+.skills-overview__list strong {
+  color: #76537d;
+  font-weight: 600;
+}
+.skills__group,
+.achievement__header h4 {
+  line-height: 1.6;
+}
